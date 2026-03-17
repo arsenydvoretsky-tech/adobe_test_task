@@ -1,0 +1,5 @@
+{
+  "name": "Creative Automation Pipeline",
+  "description": "Proof-of-concept application that automates creative asset generation for social ad campaigns using GenAI.",
+  "requestFramePermissions": []
+}

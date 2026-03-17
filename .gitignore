@@ -1,0 +1,30 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Java / Gradle build artifacts
+backend/build/
+backend/target/
+backend/.gradle/
+
+# Frontend build artifacts
+frontend/dist/
+frontend/dist-server/
+frontend/node_modules/
+
+# Generated outputs (images)
+backend/outputs/
+frontend/outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
